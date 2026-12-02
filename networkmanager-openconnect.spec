@@ -3,10 +3,10 @@
 Summary:	NetworkManager VPN integration for openconnect
 Name:		networkmanager-openconnect
 Version:	1.2.10
-Release:	2
+Release:	3
 License:	GPLv2+
 Group:		System/Base
-Url:		https://www.gnome.org/projects/NetworkManager/
+Url:		https://wiki.gnome.org/Projects/NetworkManager
 Source0:	http://ftp.gnome.org/pub/GNOME/sources/NetworkManager-openconnect/%{url_ver}/NetworkManager-openconnect-%{version}.tar.xz
 Source1:	%{name}.sysusers
 BuildRequires:	autoconf
